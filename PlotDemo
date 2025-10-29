@@ -1,0 +1,15 @@
+class PlotDemo {
+    static void run() {
+        System.out.println("=== PlotDemo: booking/cancel behavior ===");
+        Plot p = new Plot("1-001", PlotType.RES_5_MARLA, Shape.rectangle(20,20));
+        System.out.println(p.shortSummary());
+        System.out.println("Booking...");
+        boolean b = p.book();
+        System.out.println("Booked? " + b + " -> " + p.shortSummary());
+        System.out.println("Trying to book again...");
+        System.out.println("Booked? " + p.book() + " (should be false)");
+        System.out.println("Cancelling...");
+        System.out.println("Cancelled? " + p.cancelBooking() + " -> " + p.shortSummary());
+        System.out.println();
+    }
+}
